@@ -7,12 +7,10 @@
  */
 window.CLIENTEFACIL_CONFIG = {
   // === CHECKOUT KIWIFY ===
-  // Cole aqui a URL real do checkout da Kiwify (ex.: "https://pay.kiwify.com.br/SEU_CODIGO")
-  checkoutUrl: "",
+  checkoutUrl: "https://pay.kiwify.com.br/vPd01ul",
 
   // === ACESSO AO SISTEMA ===
-  // Cole aqui a URL real de login da plataforma (ex.: "https://app.clientefacil.com.br/login")
-  loginUrl: "",
+  loginUrl: "https://cliente-facil.netlify.app/login",
 
   // === DADOS DO PLANO ===
   plan: {
