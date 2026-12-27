@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ClienteFácil — Sua gestão mais organizada, em um só lugar</title>
+  <meta
+    name="description"
+    content="Organize clientes, orçamentos, oportunidades, agendamentos e lembretes em um único ambiente. Uma plataforma SaaS simples e intuitiva para pequenos negócios."
+  />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0B1120" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:title" content="ClienteFácil — Sua gestão mais organizada, em um só lugar" />
+  <meta
+    property="og:description"
+    content="Centralize clientes, orçamentos, funil de oportunidades, agendamentos e lembretes em uma plataforma feita para pequenos negócios."
+  />
+  <meta property="og:image" content="assets/screenshots/dashboard.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ClienteFácil — Gestão simples para pequenos negócios" />
+  <meta
+    name="twitter:description"
+    content="Organize clientes, orçamentos, oportunidades, agendamentos e lembretes em um único ambiente."
+  />
+  <meta name="twitter:image" content="assets/screenshots/dashboard.jpg" />
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ClienteFácil",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "Plataforma SaaS de gestão para pequenos negócios com cadastro de clientes, orçamentos, funil de oportunidades, agendamentos, lembretes e dashboard.",
+      "offers": {
+        "@type": "Offer",
+        "price": "29.90",
+        "priceCurrency": "BRL",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo principal</a>
+
+  <!-- =====================================================================
+       SEÇÃO 1 — HEADER
+       ===================================================================== -->
+  <header class="site-header" id="topo">
+    <div class="container header-inner">
+      <a class="brand-logo" href="#topo" aria-label="ClienteFácil — Início">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+            <circle cx="9" cy="7" r="4"></circle>
+            <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+          </svg>
+        </span>
+        <span class="brand-name">Cliente<span>Fácil</span></span>
+      </a>
+
+      <nav class="header-nav" aria-label="Navegação principal">
+        <a href="#funcionalidades">Funcionalidades</a>
+        <a href="#demonstracao">Demonstração</a>
+        <a href="#como-funciona">Como funciona</a>
+        <a href="#planos">Planos</a>
+        <a href="#faq">Dúvidas</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost js-login-link" href="#planos" data-link-type="login">Entrar</a>
+        <a class="btn btn-primary btn-sm" href="#planos">Começar agora</a>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-toggle"
+        aria-label="Abrir menu de navegação"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <svg class="icon-menu" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+        <svg class="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Menu Mobile -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <div class="container mobile-menu-inner">
+        <nav class="mobile-nav" aria-label="Navegação móvel">
+          <a href="#funcionalidades">Funcionalidades</a>
+          <a href="#demonstracao">Demonstração</a>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#planos">Planos</a>
+          <a href="#faq">Dúvidas</a>
+        </nav>
+        <div class="mobile-menu-actions">
+          <a class="btn btn-secondary btn-block js-login-link" href="#planos" data-link-type="login">Entrar na plataforma</a>
+          <a class="btn btn-primary btn-block" href="#planos">Começar agora</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- =====================================================================
+         SEÇÃO 2 — HERO
+         ===================================================================== -->
+    <section class="hero section">
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Software de gestão para pequenos negócios</span>
+          </div>
+
+          <h1 class="hero-title">
+            Sua gestão mais organizada, em um só lugar.
+          </h1>
+
+          <p class="hero-subtitle">
+            Organize seus clientes, acompanhe orçamentos, gerencie oportunidades e mantenha seus atendimentos sob controle com uma plataforma simples e intuitiva.
+          </p>
+
+          <div class="hero-cta-group">
+            <a class="btn btn-primary btn-lg" href="#planos">
+              <span>Começar agora</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a class="btn btn-secondary btn-lg" href="#demonstracao">Conhecer a plataforma</a>
+          </div>
+
+          <ul class="hero-highlights" aria-label="Principais módulos do ClienteFácil">
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Clientes e histórico
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Orçamentos e funil
+            </li>
+            <li>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              Agendamentos e lembretes
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="browser-mockup hero-mockup">
+            <div class="browser-bar">
+              <div class="browser-dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <div class="browser-address" aria-hidden="true">
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                </svg>
+                <span>ClienteFácil · Sistema real</span>
+              </div>
+              <button
+                type="button"
+                class="browser-zoom-btn js-zoom-trigger"
+                data-zoom-src="assets/screenshots/dashboard.jpg"
+                data-zoom-caption="Tela real: Dashboard"
+                aria-label="Ampliar captura de tela do ClienteFácil"
+              >
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="15 3 21 3 21 9"></polyline>
+                  <polyline points="9 21 3 21 3 15"></polyline>
+                  <line x1="21" y1="3" x2="14" y2="10"></line>
+                  <line x1="3" y1="21" x2="10" y2="14"></line>
+                </svg>
+                <span>Ampliar</span>
+              </button>
+            </div>
+            <div class="browser-viewport">
+              <img
+                id="hero-preview-img"
+                src="assets/screenshots/dashboard.jpg"
+                alt="Tela real do Dashboard do ClienteFácil com guia de primeiros passos, indicadores de clientes ativos, orçamentos, oportunidades, agendamentos e lembretes."
+                width="1024"
+                height="980"
+                fetchpriority="high"
+                decoding="async"
+              />
+            </div>
+            <figcaption class="hero-mockup-footer">
+              <span class="hero-mockup-note">Captura real da interface</span>
+              <div class="hero-preview-switch" role="group" aria-label="Alternar tela exibida no destaque">
+                <button type="button" class="preview-chip is-active" data-hero-screen="dashboard" aria-pressed="true">Dashboard</button>
+                <button type="button" class="preview-chip" data-hero-screen="clientes" aria-pressed="false">Clientes</button>
+                <button type="button" class="preview-chip" data-hero-screen="agendamentos" aria-pressed="false">Agenda</button>
+                <button type="button" class="preview-chip" data-hero-screen="funil" aria-pressed="false">Funil</button>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 3 — O PROBLEMA
+         ===================================================================== -->
+    <section class="section section-muted" id="problema">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">O desafio do dia a dia</span>
+          <h2 class="section-title">Seu negócio não precisa depender de informações espalhadas.</h2>
+          <p class="section-description">
+            Quando o atendimento cresce, manter cada contato, proposta e retorno em um lugar diferente gera retrabalho e dificulta o acompanhamento comercial.
+          </p>
+        </div>
+
+        <div class="problem-layout">
+          <div class="problem-list">
+            <article class="problem-item reveal">
+              <div class="icon-box icon-box-slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <line x1="17" y1="8" x2="22" y2="13"></line>
+                  <line x1="22" y1="8" x2="17" y2="13"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Clientes e contatos difíceis de acompanhar</h3>
+                <p>Telefones, e-mails e observações ficam perdidos em conversas antigas ou cadernos sem histórico organizado.</p>
+              </div>
+            </article>
+
+            <article class="problem-item reveal">
+              <div class="icon-box icon-box-slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="9" y1="15" x2="15" y2="15"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Orçamentos que ficam esquecidos</h3>
+                <p>Sem controle de valores e status, fica difícil saber quais propostas já foram enviadas ou aguardam retorno.</p>
+              </div>
+            </article>
+
+            <article class="problem-item reveal">
+              <div class="icon-box icon-box-slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="6" y1="3" x2="6" y2="15"></line>
+                  <circle cx="18" cy="6" r="3"></circle>
+                  <circle cx="6" cy="18" r="3"></circle>
+                  <path d="M18 9a9 9 0 0 1-9 9"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Oportunidades sem acompanhamento</h3>
+                <p>Negociações em aberto acabam sem visibilidade de etapa, dificultando priorizar os próximos contatos.</p>
+              </div>
+            </article>
+
+            <article class="problem-item reveal">
+              <div class="icon-box icon-box-slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Agendamentos e tarefas desorganizados</h3>
+                <p>Visitas, reuniões e retornos importantes correm o risco de passar da data quando não estão centralizados.</p>
+              </div>
+            </article>
+
+            <article class="problem-item reveal">
+              <div class="icon-box icon-box-slate" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Informações espalhadas em diferentes ferramentas</h3>
+                <p>Alternar entre WhatsApp, planilhas, anotações soltas e agendas consome tempo e quebra a rotina comercial.</p>
+              </div>
+            </article>
+          </div>
+
+          <aside class="problem-visual reveal" aria-label="Comparação entre rotina descentralizada e rotina organizada">
+            <div class="comparison-card comparison-before">
+              <span class="comparison-tag">Antes: informações espalhadas</span>
+              <ul class="scatter-grid">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                  </svg>
+                  Conversas no WhatsApp
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                    <line x1="3" y1="9" x2="21" y2="9"></line>
+                    <line x1="9" y1="21" x2="9" y2="9"></line>
+                  </svg>
+                  Planilhas isoladas
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                  </svg>
+                  Cadernos de anotação
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                  Lembretes perdidos
+                </li>
+              </ul>
+            </div>
+
+            <div class="comparison-arrow" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </div>
+
+            <div class="comparison-card comparison-after">
+              <div class="comparison-after-head">
+                <span class="brand-mark brand-mark-sm" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>Com o ClienteFácil</strong>
+                  <span>Rotina comercial centralizada em um só ambiente</span>
+                </div>
+              </div>
+              <ul class="unified-tags">
+                <li>Dashboard</li>
+                <li>Clientes</li>
+                <li>Orçamentos</li>
+                <li>Funil</li>
+                <li>Agendamentos</li>
+                <li>Lembretes</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 4 — A SOLUÇÃO
+         ===================================================================== -->
+    <section class="section" id="solucao">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">A solução</span>
+          <h2 class="section-title">Tenha tudo organizado em um único lugar.</h2>
+          <p class="section-description">
+            O ClienteFácil reúne as principais rotinas comerciais do seu negócio em uma interface limpa, clara e fácil de consultar no dia a dia.
+          </p>
+        </div>
+
+        <div class="solution-pillars">
+          <article class="pillar-card reveal">
+            <div class="icon-box icon-box-brand" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </div>
+            <h3>Centralização real</h3>
+            <p>Acesse o cadastro de clientes, propostas, negociações, compromissos e retornos a partir de um único menu lateral.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="icon-box icon-box-brand" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 16v-4"></path>
+                <path d="M12 8h.01"></path>
+              </svg>
+            </div>
+            <h3>Clareza para o dia a dia</h3>
+            <p>Telas diretas, sem excesso de menus ou termos complicados, para que você e sua equipe encontrem o que precisam rapidamente.</p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <div class="icon-box icon-box-brand" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="3"></circle>
+                <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+              </svg>
+            </div>
+            <h3>Estrutura pronta para sua empresa</h3>
+            <p>Configure dados da empresa, equipe e notificações dentro do próprio sistema, mantendo tudo alinhado à sua operação.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 5 — FUNCIONALIDADES (6 cards exatos)
+         ===================================================================== -->
+    <section class="section section-muted" id="funcionalidades">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Funcionalidades</span>
+          <h2 class="section-title">Os recursos essenciais para organizar seu atendimento</h2>
+          <p class="section-description">
+            Cada módulo foi pensado para atender uma etapa clara da rotina comercial de pequenos negócios.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Card 1: Clientes -->
+          <article class="feature-card feature-card-featured reveal">
+            <div class="feature-card-top">
+              <div class="icon-box icon-box-brand" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <span class="feature-badge">Captura real</span>
+            </div>
+            <h3>Clientes</h3>
+            <ul class="feature-points">
+              <li>Cadastre clientes com busca rápida por nome, e-mail ou telefone.</li>
+              <li>Consulte informações e histórico de atendimento em um só lugar.</li>
+            </ul>
+            <button
+              type="button"
+              class="feature-thumb js-zoom-trigger"
+              data-zoom-src="assets/screenshots/clientes.jpg"
+              data-zoom-caption="Tela real de Clientes do ClienteFácil"
+              aria-label="Ver captura real da tela de Clientes"
+            >
+              <img src="assets/screenshots/clientes.jpg" alt="Prévia real da tela de Clientes do ClienteFácil" loading="lazy" decoding="async" />
+              <span class="feature-thumb-label">Ampliar tela real</span>
+            </button>
+          </article>
+
+          <!-- Card 2: Orçamentos -->
+          <article class="feature-card feature-card-featured reveal">
+            <div class="feature-card-top">
+              <div class="icon-box icon-box-brand" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                  <line x1="16" y1="13" x2="8" y2="13"></line>
+                  <line x1="16" y1="17" x2="8" y2="17"></line>
+                  <line x1="10" y1="9" x2="8" y2="9"></line>
+                </svg>
+              </div>
+              <span class="feature-badge">Captura real</span>
+            </div>
+            <h3>Orçamentos</h3>
+            <ul class="feature-points">
+              <li>Crie propostas de forma estruturada.</li>
+              <li>Organize valores e acompanhe o status de cada orçamento.</li>
+            </ul>
+            <button
+              type="button"
+              class="feature-thumb js-zoom-trigger"
+              data-zoom-src="assets/screenshots/orcamentos.jpg"
+              data-zoom-caption="Tela real: Orçamentos"
+              aria-label="Ver captura real da tela de Orçamentos"
+            >
+              <img src="assets/screenshots/orcamentos.jpg" alt="Prévia real da tela de Orçamentos do ClienteFácil" loading="lazy" decoding="async" />
+              <span class="feature-thumb-label">Ampliar tela real</span>
+            </button>
+          </article>
+
+          <!-- Card 3: Funil de oportunidades -->
+          <article class="feature-card feature-card-featured reveal">
+            <div class="feature-card-top">
+              <div class="icon-box icon-box-brand" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"></polygon>
+                </svg>
+              </div>
+              <span class="feature-badge">Captura real</span>
+            </div>
+            <h3>Funil de oportunidades</h3>
+            <ul class="feature-points">
+              <li>Visualize oportunidades organizadas por etapa.</li>
+              <li>Acompanhe o andamento das negociações com mais clareza.</li>
+            </ul>
+            <button
+              type="button"
+              class="feature-thumb js-zoom-trigger"
+              data-zoom-src="assets/screenshots/funil.jpg"
+              data-zoom-caption="Tela real: Funil"
+              aria-label="Ver captura real da tela de Funil de oportunidades"
+            >
+              <img src="assets/screenshots/funil.jpg" alt="Prévia real da tela do Funil de atendimento do ClienteFácil" loading="lazy" decoding="async" />
+              <span class="feature-thumb-label">Ampliar tela real</span>
+            </button>
+          </article>
+
+          <!-- Card 4: Agendamentos -->
+          <article class="feature-card feature-card-featured reveal">
+            <div class="feature-card-top">
+              <div class="icon-box icon-box-brand" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <span class="feature-badge">Captura real</span>
+            </div>
+            <h3>Agendamentos</h3>
+            <ul class="feature-points">
+              <li>Organize compromissos e atendimentos em calendário ou lista.</li>
+              <li>Conclua, cancele ou registre ausências com facilidade.</li>
+            </ul>
+            <button
+              type="button"
+              class="feature-thumb js-zoom-trigger"
+              data-zoom-src="assets/screenshots/agendamentos.jpg"
+              data-zoom-caption="Tela real: Agendamentos"
+              aria-label="Ver captura real da tela de Agendamentos"
+            >
+              <img src="assets/screenshots/agendamentos.jpg" alt="Prévia real da tela de Agendamentos do ClienteFácil" loading="lazy" decoding="async" />
+              <span class="feature-thumb-label">Ampliar tela real</span>
+            </button>
+          </article>
+
+          <!-- Card 5: Lembretes -->
+          <article class="feature-card feature-card-featured reveal">
+            <div class="feature-card-top">
+              <div class="icon-box icon-box-brand" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path>
+                  <path d="M13.73 21a2 2 0 0 1-3.46 0"></path>
+                </svg>
+              </div>
+              <span class="feature-badge">Captura real</span>
+            </div>
+            <h3>Lembretes</h3>
+            <ul class="feature-points">
+              <li>Registre tarefas e retornos importantes com prazo.</li>
+              <li>Acompanhe lembretes pendentes e atrasados.</li>
+            </ul>
+            <button
+              type="button"
+              class="feature-thumb js-zoom-trigger"
+              data-zoom-src="assets/screenshots/lembretes.jpg"
+              data-zoom-caption="Tela real: Lembretes"
+              aria-label="Ver captura real da tela de Lembretes"
+            >
+              <img src="assets/screenshots/lembretes.jpg" alt="Prévia real da tela de Lembretes do ClienteFácil" loading="lazy" decoding="async" />
+              <span class="feature-thumb-label">Ampliar tela real</span>
+            </button>
+          </article>
+
+          <!-- Card 6: Dashboard -->
+          <article class="feature-card feature-card-featured reveal">
+            <div class="feature-card-top">
+              <div class="icon-box icon-box-brand" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="9" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="5" rx="1"></rect>
+                  <rect x="14" y="12" width="7" height="9" rx="1"></rect>
+                  <rect x="3" y="16" width="7" height="5" rx="1"></rect>
+                </svg>
+              </div>
+              <span class="feature-badge">Captura real</span>
+            </div>
+            <h3>Dashboard</h3>
+            <ul class="feature-points">
+              <li>Visualize indicadores e informações importantes do negócio.</li>
+              <li>Tenha uma visão geral da sua operação ao entrar na plataforma.</li>
+            </ul>
+            <button
+              type="button"
+              class="feature-thumb js-zoom-trigger"
+              data-zoom-src="assets/screenshots/dashboard.jpg"
+              data-zoom-caption="Tela real: Dashboard"
+              aria-label="Ver captura real da tela do Dashboard"
+            >
+              <img src="assets/screenshots/dashboard.jpg" alt="Prévia real da tela do Dashboard do ClienteFácil" loading="lazy" decoding="async" />
+              <span class="feature-thumb-label">Ampliar tela real</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 6 — DEMONSTRAÇÃO DO PRODUTO
+         ===================================================================== -->
+    <section class="section" id="demonstracao">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Demonstração do produto</span>
+          <h2 class="section-title">Conheça a interface real do ClienteFácil</h2>
+          <p class="section-description">
+            Navegue pelos módulos do sistema. Exibimos apenas capturas reais da plataforma, sem telas fictícias ou indicadores inventados.
+          </p>
+        </div>
+
+        <div class="demo-shell reveal">
+          <div class="demo-tabs" role="tablist" aria-label="Telas do ClienteFácil">
+            <button type="button" class="demo-tab is-active" role="tab" id="tab-dashboard" aria-selected="true" aria-controls="panel-dashboard" data-tab="dashboard">
+              <span class="tab-dot is-ready" aria-hidden="true"></span>
+              Dashboard
+            </button>
+            <button type="button" class="demo-tab" role="tab" id="tab-clientes" aria-selected="false" aria-controls="panel-clientes" data-tab="clientes">
+              <span class="tab-dot is-ready" aria-hidden="true"></span>
+              Clientes
+            </button>
+            <button type="button" class="demo-tab" role="tab" id="tab-orcamentos" aria-selected="false" aria-controls="panel-orcamentos" data-tab="orcamentos">
+              <span class="tab-dot is-ready" aria-hidden="true"></span>
+              Orçamentos
+            </button>
+            <button type="button" class="demo-tab" role="tab" id="tab-funil" aria-selected="false" aria-controls="panel-funil" data-tab="funil">
+              <span class="tab-dot is-ready" aria-hidden="true"></span>
+              Funil
+            </button>
+            <button type="button" class="demo-tab" role="tab" id="tab-agendamentos" aria-selected="false" aria-controls="panel-agendamentos" data-tab="agendamentos">
+              <span class="tab-dot is-ready" aria-hidden="true"></span>
+              Agendamentos
+            </button>
+            <button type="button" class="demo-tab" role="tab" id="tab-lembretes" aria-selected="false" aria-controls="panel-lembretes" data-tab="lembretes">
+              <span class="tab-dot is-ready" aria-hidden="true"></span>
+              Lembretes
+            </button>
+          </div>
+
+          <div class="demo-panels">
+            <!-- Panel: Dashboard -->
+            <div class="demo-panel is-active" role="tabpanel" id="panel-dashboard" aria-labelledby="tab-dashboard" data-panel="dashboard">
+              <div class="demo-panel-meta">
+                <div>
+                  <h3>Dashboard</h3>
+                  <p>Visão geral do negócio com os principais indicadores, resumo de orçamentos, funil, próximos agendamentos e lembretes atrasados.</p>
+                </div>
+                <span class="status-pill status-pill-ready">Captura real</span>
+              </div>
+              <div class="demo-screen-slot" data-slot="dashboard"></div>
+            </div>
+
+            <!-- Panel: Clientes -->
+            <div class="demo-panel" role="tabpanel" id="panel-clientes" aria-labelledby="tab-clientes" data-panel="clientes" hidden>
+              <div class="demo-panel-meta">
+                <div>
+                  <h3>Clientes</h3>
+                  <p>Consulte, cadastre e acompanhe o histórico de contato dos clientes, com busca por nome, e-mail ou telefone e ordenação rápida.</p>
+                </div>
+                <span class="status-pill status-pill-ready">Captura real</span>
+              </div>
+              <div class="demo-screen-slot" data-slot="clientes"></div>
+            </div>
+
+            <!-- Panel: Orçamentos -->
+            <div class="demo-panel" role="tabpanel" id="panel-orcamentos" aria-labelledby="tab-orcamentos" data-panel="orcamentos" hidden>
+              <div class="demo-panel-meta">
+                <div>
+                  <h3>Orçamentos</h3>
+                  <p>Crie propostas comerciais, organize valores e acompanhe o status de cada orçamento (rascunho, enviado, aprovado, rejeitado, expirado ou cancelado).</p>
+                </div>
+                <span class="status-pill status-pill-ready">Captura real</span>
+              </div>
+              <div class="demo-screen-slot" data-slot="orcamentos"></div>
+            </div>
+
+            <!-- Panel: Funil -->
+            <div class="demo-panel" role="tabpanel" id="panel-funil" aria-labelledby="tab-funil" data-panel="funil" hidden>
+              <div class="demo-panel-meta">
+                <div>
+                  <h3>Funil de oportunidades</h3>
+                  <p>Visualize oportunidades por etapa e acompanhe o andamento das negociações do primeiro contato ao fechamento.</p>
+                </div>
+                <span class="status-pill status-pill-ready">Captura real</span>
+              </div>
+              <div class="demo-screen-slot" data-slot="funil"></div>
+            </div>
+
+            <!-- Panel: Agendamentos -->
+            <div class="demo-panel" role="tabpanel" id="panel-agendamentos" aria-labelledby="tab-agendamentos" data-panel="agendamentos" hidden>
+              <div class="demo-panel-meta">
+                <div>
+                  <h3>Agendamentos</h3>
+                  <p>Organize visitas, reuniões e atendimentos por data em visualização de calendário ou lista, com acompanhamento dos compromissos do dia.</p>
+                </div>
+                <span class="status-pill status-pill-ready">Captura real</span>
+              </div>
+              <div class="demo-screen-slot" data-slot="agendamentos"></div>
+            </div>
+
+            <!-- Panel: Lembretes -->
+            <div class="demo-panel" role="tabpanel" id="panel-lembretes" aria-labelledby="tab-lembretes" data-panel="lembretes" hidden>
+              <div class="demo-panel-meta">
+                <div>
+                  <h3>Lembretes</h3>
+                  <p>Registre tarefas e retornos com prazo e acompanhe lembretes pendentes, atrasados, concluídos ou cancelados.</p>
+                </div>
+                <span class="status-pill status-pill-ready">Captura real</span>
+              </div>
+              <div class="demo-screen-slot" data-slot="lembretes"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 7 — COMO FUNCIONA
+         ===================================================================== -->
+    <section class="section section-muted" id="como-funciona">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Como funciona</span>
+          <h2 class="section-title">Comece a organizar seu negócio em três passos</h2>
+          <p class="section-description">
+            Um fluxo simples e direto para colocar sua rotina comercial no lugar, sem configurações complexas.
+          </p>
+        </div>
+
+        <ol class="steps-grid">
+          <li class="step-card reveal">
+            <span class="step-number">01</span>
+            <div class="icon-box icon-box-brand" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="8.5" cy="7" r="4"></circle>
+                <line x1="20" y1="8" x2="20" y2="14"></line>
+                <line x1="23" y1="11" x2="17" y2="11"></line>
+              </svg>
+            </div>
+            <h3>Crie sua conta</h3>
+            <p>Realize sua assinatura e acesse o ambiente do ClienteFácil pelo navegador, sem precisar instalar programas.</p>
+          </li>
+
+          <li class="step-card reveal">
+            <span class="step-number">02</span>
+            <div class="icon-box icon-box-brand" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"></path>
+                <path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"></path>
+              </svg>
+            </div>
+            <h3>Organize seus clientes e atendimentos</h3>
+            <p>Cadastre seus clientes, registre orçamentos, oportunidades, agendamentos e lembretes conforme sua rotina.</p>
+          </li>
+
+          <li class="step-card reveal">
+            <span class="step-number">03</span>
+            <div class="icon-box icon-box-brand" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+              </svg>
+            </div>
+            <h3>Acompanhe suas atividades pelo ClienteFácil</h3>
+            <p>Consulte seus indicadores no dashboard, revise pendências e mantenha o histórico do seu negócio sempre acessível.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 8 — PLANOS E PREÇOS
+         ===================================================================== -->
+    <section class="section" id="planos">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Planos e preços</span>
+          <h2 class="section-title">Um plano direto e transparente</h2>
+          <p class="section-description">
+            Tudo o que o ClienteFácil oferece reunido em uma assinatura mensal simples, sem surpresas.
+          </p>
+        </div>
+
+        <div class="pricing-wrapper reveal">
+          <article class="pricing-card">
+            <div class="pricing-header">
+              <div class="pricing-plan-name">
+                <span class="brand-mark brand-mark-sm" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="9" cy="7" r="4"></circle>
+                    <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                    <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                  </svg>
+                </span>
+                <h3>ClienteFácil</h3>
+              </div>
+              <p class="pricing-subtitle">Plano mensal completo para organizar a gestão comercial do seu negócio.</p>
+            </div>
+
+            <div class="pricing-price-box">
+              <div class="price-display">
+                <span class="price-currency" id="plan-currency">R$</span>
+                <span class="price-value" id="plan-price">29,90</span>
+                <span class="price-period" id="plan-period">/mês</span>
+              </div>
+              <p class="price-billing-note" id="plan-billing-note">
+                Assinatura mensal recorrente, processada via checkout seguro da Kiwify.
+              </p>
+            </div>
+
+            <div class="pricing-features-wrap">
+              <p class="pricing-includes-title">O que está incluído:</p>
+              <ul class="pricing-features">
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Acesso à plataforma
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Cadastro e gerenciamento de clientes
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Gerenciamento de orçamentos
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Funil de oportunidades
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Agendamentos
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Lembretes
+                </li>
+                <li>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Dashboard
+                </li>
+              </ul>
+            </div>
+
+            <a class="btn btn-primary btn-lg btn-block js-checkout-link" href="#planos" data-link-type="checkout">
+              Assinar agora
+            </a>
+
+            <p class="pricing-conditions">
+              Cobrança mensal de <strong>R$ 29,90</strong>. As condições de pagamento, renovação e gerenciamento da assinatura ficam disponíveis no checkout da Kiwify no momento da contratação.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 9 — PERGUNTAS FREQUENTES (FAQ)
+         ===================================================================== -->
+    <section class="section section-muted" id="faq">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-label">Perguntas frequentes</span>
+          <h2 class="section-title">Tire suas dúvidas antes de começar</h2>
+          <p class="section-description">
+            Respostas objetivas sobre o funcionamento e a contratação do ClienteFácil.
+          </p>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-1" id="faq-btn-1">
+                <span>O que é o ClienteFácil?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <div class="faq-panel-inner">
+                <p>O ClienteFácil é uma plataforma SaaS de gestão para pequenos negócios que reúne dashboard, cadastro e histórico de clientes, orçamentos, funil de oportunidades, agendamentos, lembretes e configurações da empresa em um único ambiente.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2" id="faq-btn-2">
+                <span>Para quem a plataforma foi desenvolvida?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq-panel-inner">
+                <p>Foi desenvolvida para pequenos negócios e prestadores de serviço que desejam sair de informações espalhadas entre WhatsApp, planilhas e cadernos e passar a acompanhar clientes, propostas e atendimentos com mais organização.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-3" id="faq-btn-3">
+                <span>Como funciona o acesso?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <div class="faq-panel-inner">
+                <p>Após a confirmação da assinatura, o acesso é realizado online por meio de login e senha no endereço oficial da plataforma.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4" id="faq-btn-4">
+                <span>Preciso instalar algum programa?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <div class="faq-panel-inner">
+                <p>Não. O ClienteFácil funciona diretamente pelo navegador em computadores, notebooks, tablets e smartphones com acesso à internet.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-5" id="faq-btn-5">
+                <span>Como funciona a assinatura?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <div class="faq-panel-inner">
+                <p>A contratação é feita pelo checkout da Kiwify no valor de R$ 29,90 por mês, com renovação mensal conforme as condições apresentadas na tela de pagamento.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-6" id="faq-btn-6">
+                <span>Como funciona o cancelamento?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <div class="faq-panel-inner">
+                <p>O cancelamento da assinatura pode ser solicitado diretamente pela plataforma de pagamento utilizada na contratação (Kiwify) ou entrando em contato com o nosso suporte, seguindo as condições comerciais exibidas no checkout.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <h3>
+              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-7" id="faq-btn-7">
+                <span>Como entro em contato com o suporte?</span>
+                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+            </h3>
+            <div class="faq-panel" id="faq-7" role="region" aria-labelledby="faq-btn-7" hidden>
+              <div class="faq-panel-inner">
+                <p id="faq-support-answer">Você pode entrar em contato pelos canais oficiais de suporte informados no rodapé desta página ou na área de atendimento da sua compra na Kiwify.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SEÇÃO 10 — CTA FINAL
+         ===================================================================== -->
+    <section class="section final-cta-section">
+      <div class="container">
+        <div class="final-cta-card reveal">
+          <h2>Organize melhor seu negócio a partir de agora.</h2>
+          <p>Tenha seus clientes, orçamentos e atendimentos organizados em um só lugar.</p>
+          <a class="btn btn-light btn-lg js-checkout-link" href="#planos" data-link-type="checkout">
+            <span>Começar agora</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       SEÇÃO 11 — FOOTER
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand-logo" href="#topo" aria-label="ClienteFácil — Voltar ao topo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <span class="brand-name brand-name-light">Cliente<span>Fácil</span></span>
+          </a>
+          <p class="footer-description">
+            Plataforma de gestão para pequenos negócios. Organize clientes, orçamentos, oportunidades, agendamentos e lembretes em um único ambiente.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#funcionalidades">Funcionalidades</a></li>
+            <li><a href="#demonstracao">Demonstração</a></li>
+            <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#planos">Planos e preços</a></li>
+            <li><a href="#faq">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contato e suporte</h4>
+          <ul id="footer-contact-list">
+            <li><a href="mailto:clientefacil.saas@gmail.com">clientefacil.saas@gmail.com</a></li>
+            <li><a href="https://wa.me/5514991840826" target="_blank" rel="noopener noreferrer">WhatsApp: (14) 99184-0826</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Acesso</h4>
+          <ul>
+            <li><a href="#planos" class="js-login-link" data-link-type="login">Entrar na plataforma</a></li>
+            <li><a href="#planos" class="js-checkout-link" data-link-type="checkout">Assinar agora</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p id="footer-copyright">© 2026 ClienteFácil. Todos os direitos reservados.</p>
+        <p id="footer-business-info" class="footer-business-info" hidden></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal para ampliar capturas reais -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-bar">
+        <p id="lightbox-caption">Captura real do ClienteFácil</p>
+        <button type="button" class="lightbox-close" data-close-lightbox aria-label="Fechar visualização ampliada">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <!-- Aviso discreto para links ainda não configurados em config.js -->
+  <div class="toast" id="config-toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="config.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
