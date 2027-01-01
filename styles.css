@@ -268,7 +268,8 @@ code {
   border-radius: var(--radius-sm);
   border: 1px solid transparent;
   transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), color 0.2s var(--ease), box-shadow 0.2s var(--ease), transform 0.15s var(--ease);
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
 }
 
 .btn:active {
@@ -279,11 +280,12 @@ code {
   min-height: 40px;
   padding: 0 16px;
   font-size: 0.875rem;
+  white-space: nowrap;
 }
 
 .btn-lg {
   min-height: 50px;
-  padding: 0 26px;
+  padding: 12px 26px;
   font-size: 1rem;
   border-radius: 10px;
 }
@@ -518,10 +520,11 @@ code {
 }
 
 .hero-title {
-  font-size: clamp(2.125rem, 4vw, 3.25rem);
+  font-size: clamp(1.95rem, 3.55vw, 2.85rem);
   font-weight: 800;
   letter-spacing: -0.03em;
-  line-height: 1.1;
+  line-height: 1.12;
+  text-wrap: balance;
   margin-bottom: 20px;
 }
 
@@ -1454,10 +1457,62 @@ code {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 12px 20px;
   padding-top: 24px;
   font-size: 0.8125rem;
   color: #64748b;
+}
+
+.footer-legal-links {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #64748b;
+}
+
+.footer-legal-link {
+  background: transparent;
+  border: none;
+  padding: 0;
+  font-size: 0.8125rem;
+  color: #94a3b8;
+  transition: color 0.15s ease;
+}
+
+.footer-legal-link:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+.legal-modal-dialog {
+  max-width: 680px;
+}
+
+.legal-modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--slate-700);
+}
+
+.legal-modal-body h4 {
+  font-size: 1rem;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+
+.legal-modal-body p + p {
+  margin-top: 10px;
+}
+
+.legal-modal-body a {
+  color: var(--brand-600);
+  font-weight: 600;
+}
+
+.legal-modal-body a:hover {
+  text-decoration: underline;
 }
 
 /* ==========================================================================

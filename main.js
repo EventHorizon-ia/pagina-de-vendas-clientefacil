@@ -452,7 +452,73 @@
   }
 
   /* -------------------------------------------------------------------------
-     8. Animações sutis de entrada ao rolar
+     8. Modal de Documentos Legais (Política de Privacidade e Termos de Uso)
+     ------------------------------------------------------------------------- */
+  function initLegalModal() {
+    const modal = document.getElementById("legal-modal");
+    const titleEl = document.getElementById("legal-modal-title");
+    const bodyEl = document.getElementById("legal-modal-body");
+    let lastFocused = null;
+
+    if (!modal || !titleEl || !bodyEl) return;
+
+    const docs = {
+      privacidade: {
+        title: "Política de Privacidade — ClienteFácil",
+        templateId: "legal-tpl-privacidade"
+      },
+      termos: {
+        title: "Termos de Uso — ClienteFácil",
+        templateId: "legal-tpl-termos"
+      }
+    };
+
+    function openLegal(docKey) {
+      const doc = docs[docKey];
+      if (!doc) return;
+      const tpl = document.getElementById(doc.templateId);
+      if (!tpl) return;
+
+      lastFocused = document.activeElement;
+      titleEl.textContent = doc.title;
+      bodyEl.innerHTML = "";
+      bodyEl.appendChild(tpl.content.cloneNode(true));
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+
+      const closeBtn = modal.querySelector(".lightbox-close");
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeLegal() {
+      modal.hidden = true;
+      document.body.style.overflow = "";
+      if (lastFocused && typeof lastFocused.focus === "function") {
+        lastFocused.focus();
+      }
+    }
+
+    document.addEventListener("click", (event) => {
+      const trigger = event.target.closest("[data-open-legal]");
+      if (trigger) {
+        openLegal(trigger.getAttribute("data-open-legal"));
+        return;
+      }
+
+      if (event.target.closest("[data-close-legal]")) {
+        closeLegal();
+      }
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !modal.hidden) {
+        closeLegal();
+      }
+    });
+  }
+
+  /* -------------------------------------------------------------------------
+     9. Animações sutis de entrada ao rolar
      ------------------------------------------------------------------------- */
   function initReveal() {
     const elements = document.querySelectorAll(".reveal");
@@ -492,5 +558,6 @@
   initDemoTabs();
   initLightbox();
   initFaq();
+  initLegalModal();
   initReveal();
 })();
